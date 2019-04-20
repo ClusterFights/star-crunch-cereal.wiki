@@ -1,4 +1,4 @@
-#Welcome to the star-crunch-cereal wiki!
+# Welcome to the star-crunch-cereal wiki!
 
 ## SamD21G18A Peripheral to Cyclone 10 LP Pin List
 
